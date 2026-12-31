@@ -1,0 +1,8 @@
+Laberinto de Amor
+
+Musica (audio), de Lix, CC0, https://www.lixgame.com
+- menulix: Mike Spanner
+- assembly-line, beach-and-sailboats, driving, foggy-streets-at-night, meadow-sunrise: Minim y mobius
+Cambios: volumen parejo y formato mp3
+
+Codigo, niveles y sonidos: cheagana.com

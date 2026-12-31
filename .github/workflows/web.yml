@@ -1,0 +1,15 @@
+name: Web
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: web
+  cancel-in-progress: true
+jobs:
+  web:
+    uses: CheAgana/MyNiEcomerce/.github/workflows/juego.yml@main
